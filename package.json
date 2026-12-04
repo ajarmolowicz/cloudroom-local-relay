@@ -1,0 +1,21 @@
+{
+  "name": "room-plugin-local-relay",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reach this Cloudroom server from SSH machines and other computers through an authenticated loopback relay.",
+  "engines": {
+    "room": ">=0.0"
+  },
+  "room": {
+    "name": "Local Relay",
+    "description": "Reach this Cloudroom server from SSH machines and other computers through an authenticated loopback relay.",
+    "branding": {
+      "icon": "Cable"
+    },
+    "server": "./server.ts"
+  },
+  "keywords": [
+    "room-plugin"
+  ]
+}
