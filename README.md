@@ -82,6 +82,17 @@ computer's own window.
   the original grant); run `forget-machine`.
 - Changing the port setting takes effect after a Cloudroom restart.
 
+## Scripts
+
+`scripts/patch-remote-icon.sh` is a separate, unofficial patch for an extracted Cloudroom Linux AppImage. It
+is not part of the plugin. Threads that run on another machine get a blue laptop icon in the sidebar with a
+"Runs on <machine>" tooltip. It edits minified code and stops with an error when a release changes that code.
+
+```sh
+Cloudroom-x86_64.AppImage --appimage-extract
+scripts/patch-remote-icon.sh squashfs-root   # then run squashfs-root/AppRun
+```
+
 ## License
 
 Apache-2.0
